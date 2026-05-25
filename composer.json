@@ -1,0 +1,13 @@
+{
+  "name": "aghajani/silver-trading",
+  "description": "Enterprise Silver Trading Platform for Aghajani Handicrafts",
+  "type": "wordpress-plugin",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Aghajani\\Trading\\": "src/"
+    }
+  }
+}
